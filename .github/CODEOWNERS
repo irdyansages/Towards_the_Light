@@ -5,11 +5,10 @@
 .gitignore              @irdyansages/project-management
 
 # Release Management
-# there is no dedicated team of release managers for this add-on
-/_server.pbl		@konecnyjakub
-/CHANGELOG.md           @konecnyjakub
-/dist/                  @konecnyjakub
-.gitattributes          @konecnyjakub
+/_server.pbl		@irdyansages/release-managers-towards-the-light
+/CHANGELOG.md           @irdyansages/release-managers-towards-the-light
+/dist/                  @irdyansages/release-managers-towards-the-light
+.gitattributes          @irdyansages/release-managers-towards-the-light
 
 # Continous integeration
 /.gitlab-ci.yml         @irdyansages/devops
